@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_root">#00000000</color>
+    <color name="window_bg">#050814</color>
+    <color name="bg_card">#B80F172A</color>
+    <color name="bg_terminal">#CC020617</color>
+    <color name="bg_tab_wrap">#AA0B1221</color>
+    <color name="stroke_neon">#5538BDF8</color>
+    <color name="neon_cyan">#38BDF8</color>
+    <color name="neon_purple">#C084FC</color>
+    <color name="neon_green">#10B981</color>
+    <color name="neon_green_dark">#022C22</color>
+    <color name="neon_amber">#FBBF24</color>
+    <color name="neon_red">#FB7185</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_log">#6EE7B7</color>
+    <color name="header_start">#CC1E1B4B</color>
+    <color name="header_mid">#CC312E81</color>
+    <color name="header_end">#CC083344</color>
+    <color name="header_stroke">#9938BDF8</color>
+    <color name="header_text">#FFFFFF</color>
+    <color name="header_sub">#E2E8F0</color>
+    <color name="badge_bg">#2E38BDF8</color>
+    <color name="track_bg">#33FFFFFF</color>
+    <color name="tab_active_text">#060913</color>
+    <color name="theme_pill_bg">#B81E293B</color>
+    <color name="theme_pill_stroke">#88C084FC</color>
+</resources>
