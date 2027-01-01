@@ -1351,7 +1351,7 @@ class MainActivity : AppCompatActivity() {
         // - scale min(1280,iw) + format=yuv420p (converts BGR24 to YUV420p for huge speedup + VideoView compatibility)
         // - mono 16kHz 64k AAC audio (4x faster than stereo 48kHz)
         // - Try native mpeg4 encoder first (significantly faster than libx264 on ARM64), then libx264 ultrafast
-        val vf = "-r 5 -vf "scale='min(1280,iw)':-2,format=yuv420p""
+        val vf = "-r 5 -vf scale='min(1280,iw)':-2,format=yuv420p"
         val aOpts = "-c:a aac -ac 1 -ar 16000 -b:a 64k"
         val qVal = if (extraCompress) "10" else "6"
 
